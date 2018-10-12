@@ -1,0 +1,1 @@
+https://github.com/clonyara/vert.x.wiki.git
